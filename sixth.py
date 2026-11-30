@@ -12,3 +12,6 @@ native = "Holagundi"
 clg_add = "Mysore University"
 print(f"\nMyself {name}, {age} years old, studying  {cls} at {clg_add}.\nI'm from {native}. \n")
 
+# update list
+no = [1, 2, 3, 4, 5]
+print(no[3])
