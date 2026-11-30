@@ -1,4 +1,4 @@
- <<<<<<<HEAD
+ 
 print("Hello, world!")
 print("vikas dupad")
 
