@@ -1,2 +1,4 @@
-#include your names first
-
+#Basic information of the person;
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+print("Hello, " + name + "! You are " + age + " years old.")
