@@ -1,3 +1,4 @@
+ <<<<<<<HEAD
 print("Hello, world!")
 print("vikas dupad")
 
@@ -10,3 +11,11 @@ print("Vikasa\nDupada")
 
 print("Vikas",end=" ")
 print("Dupad")
+
+#info
+def name():
+    print("Vikas Dupad")
+    print("This is my first python program")
+
+name()
+
