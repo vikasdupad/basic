@@ -9,4 +9,4 @@ for i in range(1,100,2):
 #Enabling tables:
 for i in range(5):
 	for j in range(11):
-	print(f"{i} X  {j} = {i*j ")            
+	  print(f"{i} X  {j} = {i*j} ")            

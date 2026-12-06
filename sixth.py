@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 
 #Basic information of the person;
@@ -39,6 +39,4 @@ clg_add()
 native()
 name()
 
-=======
-#include your names first
->>>>>>> add6
+
