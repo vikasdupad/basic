@@ -20,6 +20,7 @@ no = [1, 2, 3, 4, 5]
 print(no[3])
 
 #include your names first
+
 def name():
     print( "Vikas Dupad")
 
@@ -64,4 +65,17 @@ def run_command(args: list[str], timeout: float = 10.0) -> tuple[int, str, str]:
 if __name__ == "__main__":
     code, out, err = run_command(["python3", "--version"])
     print(f"exit={code} out={out!r} err={err!r}")
+
+
+def first_duplicate(items: list[int | str]) -> int | str | None:
+    seen: set[int | str] = set()
+    for item in items:
+        if item in seen:
+            return item
+        seen.add(item)
+    return None
+
+
+print(first_duplicate(["a", "b", "c", "b", "a"]))  # "b"
+print(first_duplicate([1, 2, 3, 4]))               # None
 

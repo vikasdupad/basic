@@ -21,6 +21,7 @@ print("Vikas",end=" ")
 print("Dupad")
 
 
+
 from __future__ import annotations
 
 import random
@@ -46,4 +47,16 @@ def retry(
             sleep_for = base_delay * (2**attempt) + jitter
             time.sleep(sleep_for)
     raise RuntimeError("Unreachable")
+
+
+def sum_even_numbers(nums: list[int]) -> int:
+    total = 0
+    for n in nums:
+        if n % 2 == 0:
+            total += n
+    return total
+
+
+print(sum_even_numbers([1, 4, 7, 10, 12]))  # 26
+print(sum_even_numbers([]))              # 0
 
