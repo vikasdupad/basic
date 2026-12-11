@@ -39,3 +39,9 @@ while True:
         print("Enter a number between 0 and 100.")
     except ValueError:
         print("Invalid input. Please enter an integer.")
+
+        raw_ids = [101, 102, 101, 105, 102, 108]
+unique_ids = sorted(set(raw_ids))
+
+print("Unique IDs:", unique_ids)
+print("Total unique:", len(unique_ids))
