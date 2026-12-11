@@ -45,3 +45,11 @@ unique_ids = sorted(set(raw_ids))
 
 print("Unique IDs:", unique_ids)
 print("Total unique:", len(unique_ids))
+
+text = input("Enter a word: ").strip().lower()
+reversed_text = text[::-1]
+
+if text == reversed_text:
+    print(f"'{text}' is a palindrome.")
+else:
+    print(f"'{text}' is not a palindrome.")
