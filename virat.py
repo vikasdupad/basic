@@ -24,3 +24,8 @@ def calculate_total(bill, tip_percent=15):
 
 print("Default tip total:", round(calculate_total(500), 2))
 print("Custom tip total:", round(calculate_total(500, 10), 2))
+
+numbers = [1, 2, 3, 4, 5, 6]
+even_squares = [n * n for n in numbers if n % 2 == 0]
+
+print("Even squares:", even_squares)
