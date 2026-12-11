@@ -29,3 +29,13 @@ numbers = [1, 2, 3, 4, 5, 6]
 even_squares = [n * n for n in numbers if n % 2 == 0]
 
 print("Even squares:", even_squares)
+
+while True:
+    try:
+        marks = int(input("Enter marks (0-100): "))
+        if 0 <= marks <= 100:
+            print("Recorded marks:", marks)
+            break
+        print("Enter a number between 0 and 100.")
+    except ValueError:
+        print("Invalid input. Please enter an integer.")
