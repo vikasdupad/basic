@@ -17,3 +17,10 @@ for word in words:
 
 for word, count in counts.items():
     print(f"{word}: {count}")
+
+def calculate_total(bill, tip_percent=15):
+    tip = bill * (tip_percent / 100)
+    return bill + tip
+
+print("Default tip total:", round(calculate_total(500), 2))
+print("Custom tip total:", round(calculate_total(500, 10), 2))
