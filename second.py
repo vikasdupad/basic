@@ -62,3 +62,11 @@ point = (12, 20)
 x, y = point
 
 print(f"x = {x}, y = {y}")
+
+scores = [72, 85, 90, 64]
+
+all_passed = all(s >= 35 for s in scores)
+any_distinction = any(s >= 85 for s in scores)
+
+print("All passed:", all_passed)
+print("Any distinction:", any_distinction)
