@@ -43,3 +43,9 @@ with open(notes_file, "r", encoding="utf-8") as f:
     content = f.read()
 
 print("File contents:\n" + content)
+
+subjects = ["DSA", "DDCO", "Probability"]
+marks = [88, 92, 81]
+
+for idx, (subject, score) in enumerate(zip(subjects, marks), start=1):
+    print(f"{idx}. {subject}: {score}/100")
