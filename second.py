@@ -102,3 +102,11 @@ tasks = ["Pull latest code", "Write unit tests", "Review diff", "Push branch"]
 
 for idx, task in enumerate(tasks, start=1):
     print(f"Step {idx}: {task}")
+
+from collections import Counter
+
+grades = ["A", "B", "A", "C", "B", "A", "D"]
+grade_counts = Counter(grades)
+
+print("Grade counts:", dict(grade_counts))
+print("Most common:", grade_counts.most_common(2))
