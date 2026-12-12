@@ -31,3 +31,15 @@ if __name__ == "__main__":
     for err_line in iter_error_lines(sample_log):
         print(err_line)
 
+
+
+notes_file = "notes.txt"
+
+with open(notes_file, "w", encoding="utf-8") as f:
+    f.write("First line\n")
+    f.write("Second line\n")
+
+with open(notes_file, "r", encoding="utf-8") as f:
+    content = f.read()
+
+print("File contents:\n" + content)
