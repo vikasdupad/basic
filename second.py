@@ -70,3 +70,14 @@ any_distinction = any(s >= 85 for s in scores)
 
 print("All passed:", all_passed)
 print("Any distinction:", any_distinction)
+
+students = [
+    {"name": "Aarav", "marks": 82},
+    {"name": "Diya", "marks": 95},
+    {"name": "Rohan", "marks": 78},
+]
+
+by_marks_desc = sorted(students, key=lambda s: s["marks"], reverse=True)
+
+for s in by_marks_desc:
+    print(f"{s['name']}: {s['marks']}")
