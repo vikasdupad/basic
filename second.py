@@ -97,3 +97,8 @@ for s in by_marks_desc:
 acct = BankAccount("Vikas", 500)
 acct.deposit(250)
 print(acct.summary())
+
+tasks = ["Pull latest code", "Write unit tests", "Review diff", "Push branch"]
+
+for idx, task in enumerate(tasks, start=1):
+    print(f"Step {idx}: {task}")
