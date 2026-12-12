@@ -110,3 +110,17 @@ grade_counts = Counter(grades)
 
 print("Grade counts:", dict(grade_counts))
 print("Most common:", grade_counts.most_common(2))
+
+import json
+
+profile = {
+    "language": "Python",
+    "level": "beginner",
+    "topics_completed": ["loops", "dicts", "classes"],
+}
+
+json_text = json.dumps(profile, indent=2)
+print("Serialized JSON:\n" + json_text)
+
+loaded = json.loads(json_text)
+print("Completed count:", len(loaded["topics_completed"]))
