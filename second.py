@@ -49,3 +49,11 @@ marks = [88, 92, 81]
 
 for idx, (subject, score) in enumerate(zip(subjects, marks), start=1):
     print(f"{idx}. {subject}: {score}/100")
+
+    text = input("Enter a word: ").strip().lower()
+reversed_text = text[::-1]
+
+if text == reversed_text:
+    print(f"'{text}' is a palindrome.")
+else:
+    print(f"'{text}' is not a palindrome.")
