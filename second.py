@@ -81,3 +81,19 @@ by_marks_desc = sorted(students, key=lambda s: s["marks"], reverse=True)
 
 for s in by_marks_desc:
     print(f"{s['name']}: {s['marks']}")
+
+    class BankAccount:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self.balance = balance
+
+    def deposit(self, amount):
+        if amount > 0:
+            self.balance += amount
+
+    def summary(self):
+        return f"{self.owner} - Balance: {self.balance}"
+
+acct = BankAccount("Vikas", 500)
+acct.deposit(250)
+print(acct.summary())
