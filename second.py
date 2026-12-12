@@ -57,3 +57,8 @@ if text == reversed_text:
     print(f"'{text}' is a palindrome.")
 else:
     print(f"'{text}' is not a palindrome.")
+
+point = (12, 20)
+x, y = point
+
+print(f"x = {x}, y = {y}")
