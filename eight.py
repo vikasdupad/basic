@@ -39,3 +39,7 @@ if withdraw > 0:
         print("Insufficient balance.")
 else:
     print("Amount must be greater than zero.")
+
+n = int(input("Enter a number: "))
+label = "Even" if n % 2 == 0 else "Odd"
+print(label)
