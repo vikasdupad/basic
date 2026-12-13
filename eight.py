@@ -27,3 +27,15 @@ if age >= 18 and has_id:
     print("Entry allowed.")
 elif age < 18 or not has_id:
     print("Entry denied.")
+
+balance = 1000
+withdraw = int(input("Enter amount to withdraw: "))
+
+if withdraw > 0:
+    if withdraw <= balance:
+        balance -= withdraw
+        print("Withdrawn:", withdraw, "| Remaining balance:", balance)
+    else:
+        print("Insufficient balance.")
+else:
+    print("Amount must be greater than zero.")
