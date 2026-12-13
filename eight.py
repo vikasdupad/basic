@@ -67,3 +67,19 @@ def even_numbers(limit):
 
 evens = list(even_numbers(12))
 print("Even numbers up to 12:", evens)
+
+from collections import defaultdict
+
+items = [
+    ("apple", "fruit"),
+    ("carrot", "vegetable"),
+    ("banana", "fruit"),
+    ("spinach", "vegetable"),
+]
+
+grouped = defaultdict(list)
+for name, category in items:
+    grouped[category].append(name)
+
+for category, names in grouped.items():
+    print(f"{category}: {', '.join(names)}")
