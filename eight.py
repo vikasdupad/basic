@@ -60,3 +60,10 @@ raw_scores = {"alice": 84, "bob": 91, "carol": 73, "dave": 65}
 
 passed_upper = {name.upper(): score for name, score in raw_scores.items() if score >= 75}
 print("Passed (>=75):", passed_upper)
+
+def even_numbers(limit):
+    for n in range(0, limit + 1, 2):
+        yield n
+
+evens = list(even_numbers(12))
+print("Even numbers up to 12:", evens)
