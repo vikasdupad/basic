@@ -55,3 +55,8 @@ match command:
         print("Service is running normally.")
     case _:
         print(f"Unknown command: '{command}'")
+
+raw_scores = {"alice": 84, "bob": 91, "carol": 73, "dave": 65}
+
+passed_upper = {name.upper(): score for name, score in raw_scores.items() if score >= 75}
+print("Passed (>=75):", passed_upper)
