@@ -83,3 +83,15 @@ for name, category in items:
 
 for category, names in grouped.items():
     print(f"{category}: {', '.join(names)}")
+
+results = [
+    ("Test 1", 76),
+    ("Test 2", 91),
+    ("Test 3", 68),
+]
+
+top_test, top_score = max(results, key=lambda entry: entry[1])
+low_test, low_score = min(results, key=lambda entry: entry[1])
+
+print(f"Highest: {top_test} ({top_score})")
+print(f"Lowest:  {low_test} ({low_score})")
