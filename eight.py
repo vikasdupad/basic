@@ -95,3 +95,11 @@ low_test, low_score = min(results, key=lambda entry: entry[1])
 
 print(f"Highest: {top_test} ({top_score})")
 print(f"Lowest:  {low_test} ({low_score})")
+
+def factorial(n):
+    if n <= 1:
+        return 1
+    return n * factorial(n - 1)
+
+num = 5
+print(f"{num}! = {factorial(num)}")
