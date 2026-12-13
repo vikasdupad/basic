@@ -43,3 +43,15 @@ else:
 n = int(input("Enter a number: "))
 label = "Even" if n % 2 == 0 else "Odd"
 print(label)
+
+command = input("Enter command (start, stop, status): ").strip().lower()
+
+match command:
+    case "start":
+        print("Service started.")
+    case "stop":
+        print("Service stopped.")
+    case "status":
+        print("Service is running normally.")
+    case _:
+        print(f"Unknown command: '{command}'")
