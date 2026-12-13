@@ -103,3 +103,14 @@ def factorial(n):
 
 num = 5
 print(f"{num}! = {factorial(num)}")
+
+rows = [
+    ("CPU", 12.5, 4500),
+    ("RAM", 8.0, 2800),
+    ("SSD", 25.0, 6200),
+]
+
+print(f"{'Part':<8} {'Share':>7} {'Price':>8}")
+print("-" * 25)
+for part, share, price in rows:
+    print(f"{part:<8} {share:>6.1f}% {price:>8}")
